@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Kauan Affonso",
+      "email": "kauan@teste.com",
+      "password": 12345,
+      "avatar": null
+    },
+    {
+      "id": 2,
+      "name": "Kauan Teste",
+      "email": "teste@teste.com",
+      "password": 12345,
+      "avatar": null
+    },
+    {
+      "name": "Rafael DJ",
+      "email": "rafadj@gmail.com",
+      "password": "12345",
+      "role": "ADMIN",
+      "id": 3
+    },
+    {
+      "name": "Rafael Mock",
+      "email": "rafa@teste.com",
+      "password": "12345",
+      "role": "ADMIN",
+      "id": 4
+    },
+    {
+      "name": "Rafael Mock",
+      "email": "rafa@teste.com",
+      "password": "12345",
+      "role": "USER",
+      "id": 5
+    },
+    {
+      "name": "teste",
+      "email": "teste@teste.com",
+      "password": "teste",
+      "role": "ADMIN",
+      "id": 6
+    },
+    {
+      "name": "Teste",
+      "email": "teste@teste.com",
+      "password": "teste",
+      "role": "ADMIN",
+      "id": 7
+    }
+  ]
+}
