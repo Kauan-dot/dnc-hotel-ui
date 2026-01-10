@@ -4,20 +4,29 @@ import Link from "@/component/Link";
 import Button from "@/component/Button";
 import { signIn } from "next-auth/react";
 import { FormEvent } from "react";
-
+import { useRouter } from "next/navigation";
 
 export default function LoginPage() {
+  const router = useRouter();
+
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault()
-    const form = event.target as HTMLFormElement
+    event.preventDefault();
+    const form = event.target as HTMLFormElement;
     const email = form.email.value;
     const password = form.password.value;
-    await signIn('credentials', {
+
+    const response = await signIn("credentials", {
       redirect: false,
       email,
       password,
-    })
-  }
+    });
+
+    if (response?.ok) {
+      router.push("/");
+    } else {
+      alert("Erro na autenticação");
+    }
+  };
 
   return (
     <article className="max-w-96 w-full flex justify-center items-center flex-col py-4 px-6 border border-light-grey-500 rounded-2xl">

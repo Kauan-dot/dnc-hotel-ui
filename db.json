@@ -4,50 +4,317 @@
       "id": 1,
       "name": "Kauan Affonso",
       "email": "kauan@teste.com",
-      "password": 12345,
-      "avatar": null
+      "role": "ADMIN",
+      "avatar": "/user-photo.jpg",
+      "createdAt": "2025-12-09T02:34:08.862Z",
+      "password": "12345"
     },
     {
       "id": 2,
-      "name": "Kauan Teste",
-      "email": "teste@teste.com",
-      "password": 12345,
-      "avatar": null
-    },
-    {
-      "name": "Rafael DJ",
-      "email": "rafadj@gmail.com",
-      "password": "12345",
+      "name": "Kauan teste",
+      "email": "kauanteste@teste.com",
       "role": "ADMIN",
-      "id": 3
+      "avatar": "/user-photo.jpg",
+      "createdAt": "2025-12-09T03:41:00.666Z",
+      "password": "12345"
     },
     {
-      "name": "Rafael Mock",
-      "email": "rafa@teste.com",
-      "password": "12345",
-      "role": "ADMIN",
-      "id": 4
-    },
-    {
-      "name": "Rafael Mock",
-      "email": "rafa@teste.com",
-      "password": "12345",
-      "role": "USER",
-      "id": 5
-    },
-    {
-      "name": "teste",
-      "email": "teste@teste.com",
-      "password": "teste",
-      "role": "ADMIN",
-      "id": 6
-    },
-    {
+      "id": 3,
       "name": "Teste",
       "email": "teste@teste.com",
-      "password": "teste",
       "role": "ADMIN",
-      "id": 7
+      "avatar": "/user-photo.jpg",
+      "createdAt": "2025-12-10T02:58:00.511Z",
+      "password": "123456"
+    },
+    {
+      "id": 4,
+      "name": "kauan123",
+      "email": "testekauan@teste.com",
+      "role": "ADMIN",
+      "avatar": "/user-photo.jpg",
+      "createdAt": "2025-12-12T02:58:09.438Z",
+      "password": "12345"
+    },
+    {
+      "id": 5,
+      "name": "Fulano",
+      "email": "fulano@teste.com",
+      "role": "USER",
+      "avatar": null,
+      "createdAt": "2025-12-27T02:38:00.603Z",
+      "password": "12345"
+    },
+    {
+      "name": "Teste DNC",
+      "email": "teste@dnc.com.br",
+      "password": "12345",
+      "role": "ADMIN",
+      "id": 6,
+      "avatar": null,
+      "createdAt": "2026-01-08T02:07:18.463Z"
+    },
+    {
+      "name": "Teste DNC",
+      "email": "teste@dnc.com.br",
+      "password": "12345",
+      "role": "ADMIN",
+      "id": 7,
+      "avatar": null,
+      "createdAt": "2026-01-08T02:12:30.775Z"
+    },
+    {
+      "name": "Teste DNC",
+      "email": "teste@dnc.com.br",
+      "password": "12345",
+      "role": "ADMIN",
+      "id": 8,
+      "avatar": null,
+      "createdAt": "2026-01-08T02:13:37.452Z"
+    }
+  ],
+  "hotels": [
+    {
+      "id": 1,
+      "name": "Hotel Dnc Electro",
+      "description": "Hotel bonito",
+      "address": "Rua Dnc, 123",
+      "image": "/hotel1.jpg",
+      "price": 300,
+      "ownerId": 3,
+      "createdAt": "2025-12-13T01:54:37.657Z",
+      "updatedAt": "2025-12-13T01:54:37.657Z",
+      "owner": {
+        "id": 3,
+        "name": "Teste",
+        "email": "teste@teste.com",
+        "role": "ADMIN",
+        "avatar": "/user-photo.jpg",
+        "createdAt": "2025-12-10T02:58:00.511Z",
+        "password": "123456"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Hotel Teste 2",
+      "description": "Hotel bonito",
+      "address": "Rua Dnc, 123",
+      "image": "/hotel7.jpg",
+      "price": 300,
+      "ownerId": 3,
+      "createdAt": "2025-12-13T01:54:37.657Z",
+      "updatedAt": "2025-12-13T01:54:37.657Z",
+      "owner": {
+        "id": 3,
+        "name": "Teste",
+        "email": "teste@teste.com",
+        "role": "ADMIN",
+        "avatar": "/user-photo.jpg",
+        "createdAt": "2025-12-10T02:58:00.511Z",
+        "password": "123456"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Hotel Teste 3",
+      "description": "Hotel bonito",
+      "address": "Rua Dnc, 123",
+      "image": "/hotel3.jpg",
+      "price": 300,
+      "ownerId": 3,
+      "createdAt": "2025-12-13T01:54:37.657Z",
+      "updatedAt": "2025-12-13T01:54:37.657Z",
+      "owner": {
+        "id": 3,
+        "name": "Teste",
+        "email": "teste@teste.com",
+        "role": "ADMIN",
+        "avatar": "/user-photo.jpg",
+        "createdAt": "2025-12-10T02:58:00.511Z",
+        "password": "123456"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Hotel Teste 4",
+      "description": "Hotel bonito",
+      "address": "Rua Dnc, 123",
+      "image": "/hotel4.jpg",
+      "price": 300,
+      "ownerId": 3,
+      "createdAt": "2025-12-13T01:54:37.657Z",
+      "updatedAt": "2025-12-13T01:54:37.657Z",
+      "owner": {
+        "id": 3,
+        "name": "Teste",
+        "email": "teste@teste.com",
+        "role": "ADMIN",
+        "avatar": "/user-photo.jpg",
+        "createdAt": "2025-12-10T02:58:00.511Z",
+        "password": "123456"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Hotel Teste 5",
+      "description": "Hotel bonito",
+      "address": "Rua Dnc, 123",
+      "image": "/hotel5.jpg",
+      "price": 300,
+      "ownerId": 3,
+      "createdAt": "2025-12-13T01:54:37.657Z",
+      "updatedAt": "2025-12-13T01:54:37.657Z",
+      "owner": {
+        "id": 3,
+        "name": "Teste",
+        "email": "teste@teste.com",
+        "role": "ADMIN",
+        "avatar": "/user-photo.jpg",
+        "createdAt": "2025-12-10T02:58:00.511Z",
+        "password": "123456"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Hotel Teste 6",
+      "description": "Hotel bonito",
+      "address": "Rua Dnc, 123",
+      "image": "/hotel6.jpg",
+      "price": 300,
+      "ownerId": 3,
+      "createdAt": "2025-12-13T01:54:37.657Z",
+      "updatedAt": "2025-12-13T01:54:37.657Z",
+      "owner": {
+        "id": 3,
+        "name": "Teste",
+        "email": "teste@teste.com",
+        "role": "ADMIN",
+        "avatar": "/user-photo.jpg",
+        "createdAt": "2025-12-10T02:58:00.511Z",
+        "password": "123456"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Hotel Teste 7",
+      "description": "Hotel bonito",
+      "address": "Rua Dnc, 123",
+      "image": "/hotel7.jpg",
+      "price": 300,
+      "ownerId": 3,
+      "createdAt": "2025-12-13T01:54:37.657Z",
+      "updatedAt": "2025-12-13T01:54:37.657Z",
+      "owner": {
+        "id": 3,
+        "name": "Teste",
+        "email": "teste@teste.com",
+        "role": "ADMIN",
+        "avatar": "/user-photo.jpg",
+        "createdAt": "2025-12-10T02:58:00.511Z",
+        "password": "123456"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Hotel Teste 8",
+      "description": "Hotel bonito",
+      "address": "Rua Dnc, 123",
+      "image": null,
+      "price": 300,
+      "ownerId": 3,
+      "createdAt": "2025-12-13T01:54:37.657Z",
+      "updatedAt": "2025-12-13T01:54:37.657Z",
+      "owner": {
+        "id": 3,
+        "name": "Teste",
+        "email": "teste@teste.com",
+        "role": "ADMIN",
+        "avatar": "/user-photo.jpg",
+        "createdAt": "2025-12-10T02:58:00.511Z",
+        "password": "123456"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Hotel Teste 9",
+      "description": "Hotel bonito",
+      "address": "Rua Dnc, 123",
+      "image": null,
+      "price": 300,
+      "ownerId": 3,
+      "createdAt": "2025-12-13T01:54:37.657Z",
+      "updatedAt": "2025-12-13T01:54:37.657Z",
+      "owner": {
+        "id": 3,
+        "name": "Teste",
+        "email": "teste@teste.com",
+        "role": "ADMIN",
+        "avatar": "/user-photo.jpg",
+        "createdAt": "2025-12-10T02:58:00.511Z",
+        "password": "123456"
+      }
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "userId": 3,
+      "hotelId": 2,
+      "checkIn": "2025-12-29T03:00:00.000Z",
+      "checkOut": "2025-12-31T03:00:00.000Z",
+      "total": 5116,
+      "status": "APROVED",
+      "createAt": "2025-12-23T02:51:55.379Z",
+      "updateAt": "2025-12-27T02:51:55.379Z",
+      "user": {
+        "id": 3,
+        "name": "Teste",
+        "email": "teste@teste.com",
+        "role": "ADMIN",
+        "avatar": "/user-photo.jpg",
+        "createdAt": "2025-12-10T02:58:00.511Z",
+        "password": "123456"
+      }
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "hotelId": 2,
+      "checkIn": "2025-12-29T03:00:00.000Z",
+      "checkOut": "2025-12-31T03:00:00.000Z",
+      "total": 5116,
+      "status": "APROVED",
+      "createAt": "2025-12-23T02:51:55.379Z",
+      "updateAt": "2025-12-27T02:51:55.379Z",
+      "user": {
+        "id": 3,
+        "name": "Teste",
+        "email": "teste@teste.com",
+        "role": "ADMIN",
+        "avatar": "/user-photo.jpg",
+        "createdAt": "2025-12-10T02:58:00.511Z",
+        "password": "123456"
+      }
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "hotelId": 2,
+      "checkIn": "2025-12-29T03:00:00.000Z",
+      "checkOut": "2025-12-31T03:00:00.000Z",
+      "total": 5116,
+      "status": "CANCELED",
+      "createAt": "2025-12-23T02:51:55.379Z",
+      "updateAt": "2025-12-27T02:51:55.379Z",
+      "user": {
+        "id": 3,
+        "name": "Teste",
+        "email": "teste@teste.com",
+        "role": "ADMIN",
+        "avatar": "/user-photo.jpg",
+        "createdAt": "2025-12-10T02:58:00.511Z",
+        "password": "123456"
+      }
     }
   ]
 }

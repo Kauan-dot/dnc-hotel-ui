@@ -1,59 +1,64 @@
 "use client";
-import Image from "next/image"
-import { ChangeEvent, InputHTMLAttributes, useState } from "react"
 
-type ImageFieldProps = InputHTMLAttributes<HTMLInputElement> &{
-    label: string;
-}
-const MAX_SIZE = 300 * 1024;
+import Image from "next/image";
+import { ChangeEvent, InputHTMLAttributes, useState } from "react";
 
-const ImageField = ({
-    id, 
-    label,
-    name
-}: ImageFieldProps) => {
-    const [image, setImage] = useState<string | null | ArrayBuffer>(null);
-    const [exceededImageSize, setExceededImageSize] = useState(false);
+type ImageFieldProps = InputHTMLAttributes<HTMLInputElement> & {
+  label: string;
+};
 
-    const handleInputChange = (e: ChangeEvent<HTMLInputElement>) => {
-        console.log(e)
-        const file = e.target.files?.[0];
-        const reader = new FileReader();
- 
-        setExceededImageSize(file?.size as number > MAX_SIZE)
+const MAX_SIZE = 800 * 1024;
 
-        reader.onloadend = () => {
-            setImage(reader.result);
-        }
+const ImageField = ({ id, label, name, defaultValue }: ImageFieldProps) => {
+  const [image, setImage] = useState<string | null | ArrayBuffer>(null);
+  const [exceededImageSize, setExceededImageSize] = useState(false);
 
-        if (file) {
-            reader.readAsDataURL(file);
-        }
+  const handleInputChange = (e: ChangeEvent<HTMLInputElement>) => {
+    console.log(e);
+    const file = e.target.files?.[0];
+    const reader = new FileReader();
+
+    setExceededImageSize((file?.size as number) > MAX_SIZE);
+
+    reader.onloadend = () => {
+      setImage(reader.result);
+    };
+
+    if (file) {
+      reader.readAsDataURL(file);
     }
+  };
 
-    return (
-        <div className="w-full flex flex-col justify-center items-center">
-            <Image
-                src={image ? (image as string) : '/default-profile.png'}
-                width={100}
-                height={100}
-                alt="Profile picture"
-                className="rounded-full relative object-cover w-24 h-24"
-            />
-            <label 
-                htmlFor={id} 
-                className="py-4 px-6 w-full border-none rounded-lg font-bold text-center cursor-pointer"
-            >
-                {label}
-            </label>
-            {exceededImageSize && (
-                <span className="text-red-500 text-xs">
-                    Essa imagem ultrapassa o tamanho maximo de 3MB
-                </span>
-            )}
-            <input type="file" name={name} id={id} className="hidden" onChange={handleInputChange}/>
-        </div>
-    )
-}
+  return (
+    <div className="w-full flex flex-col justify-center items-center">
+      <Image
+        src={(image as string) ?? defaultValue ?? "/default-profile.png"}
+        width={100}
+        height={100}
+        alt="Profile picture"
+        unoptimized
+        className="rounded-full relative object-cover w-24 h-24"
+      />
+      <label
+        htmlFor={id}
+        className="py-4 px-6 w-full border-none rounded-lg font-bold text-center cursor-pointer"
+      >
+        {label}
+      </label>
+      {exceededImageSize && (
+        <span className="text-red-500 text-xs">
+          Essa imagem ultrapassa o tamanho maximo de 3MB
+        </span>
+      )}
+      <input
+        type="file"
+        name={name}
+        id={id}
+        className="hidden"
+        onChange={handleInputChange}
+      />
+    </div>
+  );
+};
 
-export default ImageField
+export default ImageField;

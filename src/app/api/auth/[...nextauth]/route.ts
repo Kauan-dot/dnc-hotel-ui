@@ -1,9 +1,11 @@
-import NextAuth from "next-auth";
+export const runtime = "nodejs";
+
+import NextAuth, { NextAuthOptions } from "next-auth";
 import CredentialsProvider from "next-auth/providers/credentials";
 import axios from "@/api";
 import { cookies } from "next/headers";
 
-const handler = NextAuth({
+const authOptions: NextAuthOptions = {
   providers: [
     CredentialsProvider({
       name: "Credentials",
@@ -11,7 +13,6 @@ const handler = NextAuth({
         email: { label: "E-mail", type: "email" },
         password: { label: "Senha", type: "password" },
       },
-
       async authorize(credentials) {
         if (!credentials) throw new Error("no credentials!");
 
@@ -23,19 +24,14 @@ const handler = NextAuth({
         });
 
         const cookieStore = await cookies();
-        cookieStore.set("access_token", access_token, {
-          httpOnly: true,
-          path: "/",
-        });
+        cookieStore.set("access_token", access_token);
 
         const { sub: id } = JSON.parse(
           Buffer.from(access_token.split(".")[1], "base64").toString()
         );
 
         const { data: user } = await axios.get(`/users/${id}`, {
-          headers: {
-            Authorization: `Bearer ${access_token}`,
-          },
+          headers: { Authorization: `Bearer ${access_token}` },
         });
 
         return {
@@ -51,15 +47,16 @@ const handler = NextAuth({
     async jwt({ token, user }) {
       return { ...token, ...user };
     },
+
     async session({ session, token }) {
-      session.user = token;
+      session.user = token as any;
       return session;
     },
   },
 
-  pages: {
-    signIn: "/login",
-  },
-});
+  pages: { signIn: "/login" },
+};
+
+const handler = NextAuth(authOptions);
 
 export { handler as GET, handler as POST };
