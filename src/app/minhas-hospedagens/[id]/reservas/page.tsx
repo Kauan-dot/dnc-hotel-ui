@@ -5,8 +5,8 @@ import { STATUS } from "@/helpers/format/dictionary/status";
 import { Reservation } from "@/types/Reservation";
 import {
   getReservationsByHotel,
-} from "@/app/api/reservations/action";
-import { getHotelById } from "@/app/api/hotels/action";
+} from "@/app/api/reservations/actions";
+import { getHotelById } from "@/app/api/hotels/actions";
 import { DetailPageProps } from "@/types/DetailPage";
 import ReservationOwnerListItem from "@/component/DetailListItem/Owner";
 

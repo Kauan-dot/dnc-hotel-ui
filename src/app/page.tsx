@@ -2,7 +2,7 @@ import { getServerSession } from "next-auth";
 import Image from "next/image";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { getHotels } from "@/app/api/hotels/action";
+import { getHotels } from "@/app/api/hotels/actions";
 import { getFormattedPrice } from "@/helpers/format/money";
 import Pagination from "@/component/Pagination";
 

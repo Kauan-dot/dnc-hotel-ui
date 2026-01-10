@@ -5,7 +5,7 @@ import CalenderField from "@/component/Form/CalenderField"
 import { ChangeEvent, useState } from "react";
 import { getFormattedPrice } from "@/helpers/format/money";
 import Button from "@/component/Button";
-import { reserveHotelById } from "@/app/api/reservations/action";
+import { reserveHotelById } from "@/app/api/reservations/actions";
 import Alert from "@/component/Alert";
 import { useActionState } from "react";
 

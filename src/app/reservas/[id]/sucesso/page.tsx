@@ -1,4 +1,4 @@
-import { getReservationById } from "@/app/api/reservations/action"
+import { getReservationById } from "@/app/api/reservations/actions"
 import Link from "@/component/Link" 
 import { getServerSession } from "next-auth"
 import { redirect } from "next/navigation" 

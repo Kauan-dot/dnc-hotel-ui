@@ -1,6 +1,6 @@
 import { getServerSession } from "next-auth";
 import { redirect } from "next/navigation";
-import { getHotelByOwner } from "@/app/api/hotels/action";
+import { getHotelByOwner } from "@/app/api/hotels/actions";
 import HotelListItem from "@/component/HotelListItem";
 import Link from "@/component/Link";
 

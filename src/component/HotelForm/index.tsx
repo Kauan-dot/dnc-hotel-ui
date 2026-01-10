@@ -3,7 +3,7 @@ import ImageField from "../Form/ImageField";
 import TextField from "../Form/TextField";
 import Button from "../Button";
 import MoneyField from "../Form/MoneyField";
-import { createHotel, updateHotel } from "@/app/api/hotels/action";
+import { createHotel, updateHotel } from "@/app/api/hotels/actions";
 import Alert from "../Alert";
 import { Hotel } from "@/types/Hotel";
 import { useActionState } from "react";

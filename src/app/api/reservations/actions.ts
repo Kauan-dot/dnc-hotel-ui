@@ -3,7 +3,7 @@ import axios from '@/api'
 import { Reservation, ReservationStatus } from '@/types/Reservation';
 import { cookies } from 'next/headers'
 import { redirect  } from 'next/navigation';
-import { getHotelDetail } from '../hotels/action';
+import { getHotelDetail } from '../hotels/actions';
 import { Hotel } from '@/types/Hotel';
 
 export async function reserveHotelById(prevState: any,formData: FormData) {

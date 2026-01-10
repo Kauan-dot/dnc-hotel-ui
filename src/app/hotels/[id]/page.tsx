@@ -1,4 +1,4 @@
-import { getHotelDetail } from "@/app/api/hotels/action";
+import { getHotelDetail } from "@/app/api/hotels/actions";
 import DetailPage from "@/component/DetailPage";
 import { getFormattedPrice } from "@/helpers/format/money";
 import HotelBookingDetail from "./HotelBookingForm";
