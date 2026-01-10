@@ -6,8 +6,8 @@ import RadioGroup from "../Form/RadioGroup";
 import Button from "../Button";
 import Alert from "../Alert";
 import { User } from "@/types/User";
-import { signup } from "@/app/api/auth/signup/actions";
-import { updateProfile } from "@/app/api/users/actions";
+import { signup } from "@/actions/auth/signup/actions";
+import { updateProfile } from "@/actions/users/actions"; 
 import { useActionState } from "react";
 
 const initialState = { error: false, message: "" };

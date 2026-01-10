@@ -1,5 +1,5 @@
 import { getServerSession } from "next-auth";
-import { getReservationsByUser } from "../api/reservations/actions";
+import { getReservationsByUser } from "@/actions/reservations/actions"; 
 import { redirect } from "next/navigation";
 import DetailListItem from "@/component/DetailListItem";
 import Link from "@/component/Link";

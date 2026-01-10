@@ -3,7 +3,7 @@ import Button from "@/component/Button";
 import TextField from "@/component/Form/TextField";
 import Image from "next/image";
 import Link from "@/component/Link";
-import { recoverPassword } from "../../api/auth/password/actions";
+import { recoverPassword } from "../../../actions/auth/password/actions";
 import { useFormStatus } from "react-dom";
 import Alert from "@/component/Alert";
 import PasswordFields from "@/app/cadastrar/PasswordFields";

@@ -1,4 +1,4 @@
-import { getReservationById } from "@/app/api/reservations/actions";
+import { getReservationById } from "@/actions/reservations/actions"; 
 import DetailRow from "@/component/DetailListItem/DetailRow";
 import DetailPage from "@/component/DetailPage";
 import UserDetail from "@/component/UserDetail";

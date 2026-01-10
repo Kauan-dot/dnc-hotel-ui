@@ -1,9 +1,8 @@
-import { getReservationById } from "@/app/api/reservations/actions"
+import { getReservationById } from "@/actions/reservations/actions" 
 import Link from "@/component/Link" 
 import { getServerSession } from "next-auth"
 import { redirect } from "next/navigation" 
-import Image from "next/image"
-import UserDetail from "@/component/UserDetail"
+import UserDetail from "@/component/UserDetail/server"
 
 type PageProps = {
   params: Promise<{ id: string }>

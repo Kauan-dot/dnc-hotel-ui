@@ -1,5 +1,5 @@
 import DetailPage from "@/component/DetailPage";
-import { getProfile } from "../api/users/actions";
+import { getProfile } from "@/actions/users/actions"; 
 import Image from "next/image";
 import DetailRow from "@/component/DetailListItem/DetailRow";
 import Link from "next/link";

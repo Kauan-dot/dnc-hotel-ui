@@ -5,7 +5,7 @@ import DetailRow from "../DetailRow";
 import { getFormattedPrice } from "@/helpers/format/money";
 import Button from "@/component/Button";
 import { getFormattedDetailedDate } from "@/helpers/format/date";
-import { updateReservationStatus } from "@/app/api/reservations/actions";
+import { updateReservationStatus } from "@/actions/reservations/actions";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 

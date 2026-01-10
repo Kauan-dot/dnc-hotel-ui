@@ -1,4 +1,4 @@
-import { getHotelById } from "@/app/api/hotels/actions";
+import { getHotelById } from "@/actions/hotels/actions"; 
 import HotelForm from "@/component/HotelForm";
 import Link from "@/component/Link";
 import { DetailPageProps } from "@/types/DetailPage";

@@ -2,7 +2,7 @@
 import Button from "@/component/Button";
 import TextField from "@/component/Form/TextField";
 import Image from "next/image";
-import { forgotPassword } from "../../api/auth/password/actions";
+import { forgotPassword } from "../../../actions/auth/password/actions";
 import { useFormStatus } from "react-dom";
 import Alert from "@/component/Alert";
 import { useActionState } from "react";
